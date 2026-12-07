@@ -29,6 +29,7 @@ import { CharacterDetail } from "../characters/CharacterDetail.jsx";
 import { CharacterLineup } from "../characters/CharacterLineup.jsx";
 import { Lights } from "../characters/Lights.jsx";
 import { Table } from "../characters/Table.jsx";
+import { MakerCredit } from "../credits/MakerCredit.jsx";
 import { YearControls } from "../timeline/YearControls.jsx";
 import { YearPicker } from "../timeline/YearPicker.jsx";
 import { TitleOverlay } from "../title/TitleOverlay.jsx";
@@ -60,6 +61,7 @@ export function PartyScene() {
   const [holdCharacters, setHoldCharacters] = useState(false);
   const [coverSolid, setCoverSolid] = useState(false);
   const [yearPickerOpen, setYearPickerOpen] = useState(false);
+  const [makerOpen, setMakerOpen] = useState(false);
   const stageRef = useRef(null);
   const seatRefs = useRef({});
   const pendingIndex = useRef(0);
@@ -199,7 +201,7 @@ export function PartyScene() {
 
   useEffect(() => {
     const onKeyDown = (keyboardEvent) => {
-      if (yearPickerOpen) return;
+      if (yearPickerOpen || makerOpen) return;
       if (keyboardEvent.key === "ArrowLeft") {
         keyboardEvent.preventDefault();
         beginYearChange(timeline.index - 1);
@@ -211,7 +213,7 @@ export function PartyScene() {
 
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [beginYearChange, timeline.index, yearPickerOpen]);
+  }, [beginYearChange, makerOpen, timeline.index, yearPickerOpen]);
 
   useLayoutEffect(() => {
     if (!selectedId) {
@@ -302,6 +304,7 @@ export function PartyScene() {
           onNext={() => beginYearChange(timeline.index + 1)}
           onOpenYears={() => {
             if (titlePhaseRef.current !== "closed") return;
+            setMakerOpen(false);
             setYearPickerOpen(true);
           }}
         />
@@ -314,6 +317,15 @@ export function PartyScene() {
           </div>
         ) : null}
       </div>
+      <MakerCredit
+        open={makerOpen}
+        onOpen={() => {
+          if (titlePhaseRef.current !== "closed") return;
+          setYearPickerOpen(false);
+          setMakerOpen(true);
+        }}
+        onClose={() => setMakerOpen(false)}
+      />
       {yearPickerOpen ? (
         <YearPicker
           years={timeline.years}
