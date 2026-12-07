@@ -1,0 +1,20 @@
+.root {
+  position: absolute;
+}
+
+.top {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.snack {
+  position: absolute;
+  z-index: 3;
+  width: 8%;
+  height: auto;
+  bottom: 82%;
+  transform-origin: center bottom;
+  pointer-events: none;
+  user-select: none;
+}

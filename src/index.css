@@ -1,0 +1,16 @@
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: #6e655c;
+  font-family: "Jua", "Apple SD Gothic Neo", sans-serif;
+}
+
+button {
+  font-family: inherit;
+}

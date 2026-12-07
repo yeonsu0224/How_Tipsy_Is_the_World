@@ -1,0 +1,63 @@
+.controls {
+  display: grid;
+  grid-template-columns: auto minmax(8rem, 18rem) auto;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.75rem, 2vw, 1.5rem);
+  pointer-events: auto;
+}
+
+.arrow {
+  appearance: none;
+  width: clamp(2.4rem, 4.2vw, 3.2rem);
+  height: clamp(2.4rem, 4.2vw, 3.2rem);
+  border: 3px solid #3d2b22;
+  border-radius: 999px;
+  background: #fff4e4;
+  color: #3d2b22;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.arrow:hover:not(:disabled) {
+  background: #ffe0b8;
+}
+
+.arrow:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.yearBlock {
+  text-align: center;
+  color: #fff4e4;
+}
+
+.year {
+  appearance: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 400;
+  font-size: clamp(2rem, 4.4vw, 3.2rem);
+  line-height: 1;
+  cursor: pointer;
+}
+
+.year:hover {
+  color: #ffe0b8;
+}
+
+.title {
+  margin-top: 0.2rem;
+  font-size: clamp(0.85rem, 1.3vw, 1rem);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 18rem;
+}

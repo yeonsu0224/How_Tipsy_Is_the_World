@@ -1,0 +1,1402 @@
+{
+  "KOR": [
+    {
+      "year": 1990,
+      "alcohol": 8.37,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1991,
+      "alcohol": 8.24,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1992,
+      "alcohol": 8.13,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1993,
+      "alcohol": 7.82,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1994,
+      "alcohol": 8.14,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1995,
+      "alcohol": 7.94,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1996,
+      "alcohol": 8.77,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1997,
+      "alcohol": 8.69,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1998,
+      "alcohol": 8.65,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1999,
+      "alcohol": 9.16,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2000,
+      "alcohol": 10.9928,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2001,
+      "alcohol": 10.9928,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2002,
+      "alcohol": 10.769174,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2003,
+      "alcohol": 10.025064,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2004,
+      "alcohol": 9.85381,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2005,
+      "alcohol": 9.57691,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2006,
+      "alcohol": 9.527286,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2007,
+      "alcohol": 9.611316,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2008,
+      "alcohol": 9.651545,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2009,
+      "alcohol": 9.600345,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2010,
+      "alcohol": 9.447642,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2011,
+      "alcohol": 9.445004,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2012,
+      "alcohol": 9.39451,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2013,
+      "alcohol": 9.419675,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2014,
+      "alcohol": 9.454381,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2015,
+      "alcohol": 9.417794,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2016,
+      "alcohol": 9.313234,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2017,
+      "alcohol": 9.101466,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2018,
+      "alcohol": 8.965017,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2019,
+      "alcohol": 8.764729,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2020,
+      "alcohol": 8.475031,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2021,
+      "alcohol": 8.364576,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2022,
+      "alcohol": 8.364576,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    }
+  ],
+  "RUS": [
+    {
+      "year": 1990,
+      "alcohol": 7.37,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1991,
+      "alcohol": 8.05,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1992,
+      "alcohol": 7.07,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1993,
+      "alcohol": 8.36,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1994,
+      "alcohol": 8.66,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1995,
+      "alcohol": 11.22,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1996,
+      "alcohol": 9.21,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1997,
+      "alcohol": 9.25,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1998,
+      "alcohol": 9.87,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1999,
+      "alcohol": 10.7,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2000,
+      "alcohol": 14.017801,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2001,
+      "alcohol": 14.017801,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2002,
+      "alcohol": 14.302862,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2003,
+      "alcohol": 14.548002,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2004,
+      "alcohol": 14.714665,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2005,
+      "alcohol": 14.802232,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2006,
+      "alcohol": 14.96217,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2007,
+      "alcohol": 15.033771,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2008,
+      "alcohol": 14.826516,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2009,
+      "alcohol": 14.477607,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2010,
+      "alcohol": 14.1648,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2011,
+      "alcohol": 14.016853,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2012,
+      "alcohol": 13.667197,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2013,
+      "alcohol": 13.084694,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2014,
+      "alcohol": 12.343713,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2015,
+      "alcohol": 11.744386,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2016,
+      "alcohol": 11.209956,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2017,
+      "alcohol": 10.924579,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2018,
+      "alcohol": 10.722892,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2019,
+      "alcohol": 10.672345,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2020,
+      "alcohol": 10.55838,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2021,
+      "alcohol": 10.508028,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2022,
+      "alcohol": 10.508028,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    }
+  ],
+  "THA": [
+    {
+      "year": 1990,
+      "alcohol": 5.02,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1991,
+      "alcohol": 5.14,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1992,
+      "alcohol": 5.0,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1993,
+      "alcohol": 5.07,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1994,
+      "alcohol": 5.07,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1995,
+      "alcohol": 5.75,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1996,
+      "alcohol": 6.1,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1997,
+      "alcohol": 5.9,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1998,
+      "alcohol": 5.88,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1999,
+      "alcohol": 5.16,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2000,
+      "alcohol": 8.666186,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2001,
+      "alcohol": 8.666186,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2002,
+      "alcohol": 8.982904,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2003,
+      "alcohol": 9.142352,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2004,
+      "alcohol": 9.367387,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2005,
+      "alcohol": 9.442606,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2006,
+      "alcohol": 9.415572,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2007,
+      "alcohol": 8.708332,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2008,
+      "alcohol": 8.006549,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2009,
+      "alcohol": 7.42297,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2010,
+      "alcohol": 7.582198,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2011,
+      "alcohol": 7.888456,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2012,
+      "alcohol": 8.092589,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2013,
+      "alcohol": 8.170576,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2014,
+      "alcohol": 8.097746,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2015,
+      "alcohol": 8.157735,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2016,
+      "alcohol": 8.2801,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2017,
+      "alcohol": 7.942898,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2018,
+      "alcohol": 7.839015,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2019,
+      "alcohol": 7.613461,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2020,
+      "alcohol": 7.656661,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2021,
+      "alcohol": 7.625606,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2022,
+      "alcohol": 7.625606,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    }
+  ],
+  "USA": [
+    {
+      "year": 1990,
+      "alcohol": 9.24,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1991,
+      "alcohol": 8.71,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1992,
+      "alcohol": 8.71,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1993,
+      "alcohol": 8.4,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1994,
+      "alcohol": 8.25,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1995,
+      "alcohol": 8.14,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1996,
+      "alcohol": 8.18,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1997,
+      "alcohol": 8.1,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1998,
+      "alcohol": 8.1,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1999,
+      "alcohol": 8.21,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2000,
+      "alcohol": 8.813486,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2001,
+      "alcohol": 8.813486,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2002,
+      "alcohol": 8.87594,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2003,
+      "alcohol": 8.94155,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2004,
+      "alcohol": 9.002799,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2005,
+      "alcohol": 9.062189,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2006,
+      "alcohol": 9.141604,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2007,
+      "alcohol": 9.193757,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2008,
+      "alcohol": 9.201619,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2009,
+      "alcohol": 9.132407,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2010,
+      "alcohol": 9.103503,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2011,
+      "alcohol": 9.144426,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2012,
+      "alcohol": 9.223427,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2013,
+      "alcohol": 9.263542,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2014,
+      "alcohol": 9.244449,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2015,
+      "alcohol": 9.264855,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2016,
+      "alcohol": 9.287323,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2017,
+      "alcohol": 9.32856,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2018,
+      "alcohol": 9.346061,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2019,
+      "alcohol": 9.474173,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2020,
+      "alcohol": 9.660087,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2021,
+      "alcohol": 9.810645,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2022,
+      "alcohol": 9.810645,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    }
+  ],
+  "JPN": [
+    {
+      "year": 1990,
+      "alcohol": 8.28,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1991,
+      "alcohol": 8.03,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1992,
+      "alcohol": 8.09,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1993,
+      "alcohol": 8.37,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1994,
+      "alcohol": 8.29,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1995,
+      "alcohol": 8.16,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1996,
+      "alcohol": 8.06,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1997,
+      "alcohol": 8.15,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1998,
+      "alcohol": 8.1,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1999,
+      "alcohol": 8.17,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2000,
+      "alcohol": 7.624092,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2001,
+      "alcohol": 7.624092,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2002,
+      "alcohol": 7.274637,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2003,
+      "alcohol": 7.232071,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2004,
+      "alcohol": 7.309971,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2005,
+      "alcohol": 7.395405,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2006,
+      "alcohol": 7.296154,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2007,
+      "alcohol": 7.041709,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2008,
+      "alcohol": 6.815677,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2009,
+      "alcohol": 6.742446,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2010,
+      "alcohol": 6.739232,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2011,
+      "alcohol": 6.737005,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2012,
+      "alcohol": 6.771422,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2013,
+      "alcohol": 6.735891,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2014,
+      "alcohol": 6.72019,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2015,
+      "alcohol": 6.67854,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2016,
+      "alcohol": 6.706379,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2017,
+      "alcohol": 6.680082,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2018,
+      "alcohol": 6.638901,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2019,
+      "alcohol": 6.509648,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2020,
+      "alcohol": 6.377905,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2021,
+      "alcohol": 6.310086,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2022,
+      "alcohol": 6.310086,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    }
+  ],
+  "DEU": [
+    {
+      "year": 1990,
+      "alcohol": 14.89,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1991,
+      "alcohol": 13.92,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1992,
+      "alcohol": 13.84,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1993,
+      "alcohol": 13.5,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1994,
+      "alcohol": 13.37,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1995,
+      "alcohol": 13.35,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1996,
+      "alcohol": 13.12,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1997,
+      "alcohol": 13.0,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1998,
+      "alcohol": 12.74,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1999,
+      "alcohol": 12.94,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2000,
+      "alcohol": 13.432837,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2001,
+      "alcohol": 13.432837,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2002,
+      "alcohol": 13.111958,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2003,
+      "alcohol": 12.905879,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2004,
+      "alcohol": 12.723256,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2005,
+      "alcohol": 12.66385,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2006,
+      "alcohol": 12.514424,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2007,
+      "alcohol": 12.399231,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2008,
+      "alcohol": 12.223795,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2009,
+      "alcohol": 12.156904,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2010,
+      "alcohol": 12.085174,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2011,
+      "alcohol": 12.110167,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2012,
+      "alcohol": 12.103186,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2013,
+      "alcohol": 12.108966,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2014,
+      "alcohol": 12.027308,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2015,
+      "alcohol": 12.004235,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2016,
+      "alcohol": 11.932178,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2017,
+      "alcohol": 11.921227,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2018,
+      "alcohol": 11.763391,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2019,
+      "alcohol": 11.567315,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2020,
+      "alcohol": 11.305768,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2021,
+      "alcohol": 11.238516,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2022,
+      "alcohol": 11.238516,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    }
+  ],
+  "GBR": [
+    {
+      "year": 1990,
+      "alcohol": 9.96,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1991,
+      "alcohol": 10.01,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1992,
+      "alcohol": 9.65,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1993,
+      "alcohol": 9.45,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1994,
+      "alcohol": 9.41,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1995,
+      "alcohol": 9.7,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1996,
+      "alcohol": 9.75,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1997,
+      "alcohol": 9.97,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1998,
+      "alcohol": 10.14,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 1999,
+      "alcohol": 10.16,
+      "source": "recorded",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2000,
+      "alcohol": 12.065276,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2001,
+      "alcohol": 12.065276,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2002,
+      "alcohol": 12.188137,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2003,
+      "alcohol": 12.250593,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2004,
+      "alcohol": 12.249359,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2005,
+      "alcohol": 12.130165,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2006,
+      "alcohol": 11.973444,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2007,
+      "alcohol": 11.755582,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2008,
+      "alcohol": 11.476194,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2009,
+      "alcohol": 11.158688,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2010,
+      "alcohol": 10.890058,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2011,
+      "alcohol": 10.741291,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2012,
+      "alcohol": 10.532476,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2013,
+      "alcohol": 10.395645,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2014,
+      "alcohol": 10.388859,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2015,
+      "alcohol": 10.459459,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2016,
+      "alcohol": 10.588075,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2017,
+      "alcohol": 10.711757,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2018,
+      "alcohol": 10.76751,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2019,
+      "alcohol": 10.738069,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2020,
+      "alcohol": 10.790149,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2021,
+      "alcohol": 10.855462,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    },
+    {
+      "year": 2022,
+      "alcohol": 10.855462,
+      "source": "total",
+      "unit": "litres_pure_alcohol_15plus"
+    }
+  ]
+}

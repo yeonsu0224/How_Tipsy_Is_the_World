@@ -1,0 +1,28 @@
+.lineup {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 78%;
+  height: 46%;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.slot {
+  position: absolute;
+  bottom: 0;
+  width: 30%;
+  height: 100%;
+  transform: translateX(-50%);
+}
+
+.canvas {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 200%;
+  height: 340%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}

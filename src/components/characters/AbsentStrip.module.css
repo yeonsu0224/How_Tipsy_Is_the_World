@@ -1,0 +1,46 @@
+.strip {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 2.5%;
+  pointer-events: none;
+}
+
+.slot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  width: min(11vw, 140px);
+  overflow: visible;
+}
+
+.selected {
+  z-index: 5;
+}
+
+.badge {
+  padding: 0.05rem 0.5rem;
+  border: 2px solid #3d2b22;
+  border-radius: 999px;
+  background: #fff4e4;
+  color: #3d2b22;
+  font-size: clamp(0.75rem, 1.1vw, 0.9rem);
+}
+
+.portrait {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 446 / 509;
+  overflow: visible;
+  opacity: 0.72;
+  filter: grayscale(0.25);
+  pointer-events: none;
+}
+
+.label {
+  background: none;
+  color: #fff4e4;
+  font-size: clamp(0.8rem, 1.2vw, 0.95rem);
+}

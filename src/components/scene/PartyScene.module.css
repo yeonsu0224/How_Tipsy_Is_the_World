@@ -1,0 +1,123 @@
+.viewport {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  container-type: size;
+}
+
+/* bg.webp 3372×1883. 화면을 덮되, 기준은 항상 화면 하단 */
+.stage {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  translate: -50% 0;
+  aspect-ratio: 3372 / 1883;
+  width: max(100cqw, calc(100cqh * 3372 / 1883));
+  transition: filter 680ms ease;
+}
+
+.stageBlurred {
+  filter: blur(18px) brightness(0.9);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stage {
+    transition: none;
+  }
+}
+
+.bg,
+.lights,
+.absent,
+.characters,
+.table,
+.yearControls {
+  position: absolute;
+  user-select: none;
+}
+
+.bg,
+.lights,
+.table {
+  display: block;
+}
+
+.bg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.lights,
+.absent,
+.characters,
+.table,
+.yearControls {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.lights {
+  top: -200px;
+  width: 46%;
+  height: auto;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* 불참 2명 — 화면 상단에만 띄움 */
+.absent {
+  top: 4%;
+  width: 28%;
+  z-index: 4;
+  overflow: visible;
+}
+
+/*
+  파티 5명 — 테이블보다 위로 올려 얼굴/상체가 보이게 하고,
+  5명이라 자리 폭이 넓어져 키도 키울 수 있다.
+  (캐릭터는 항상 테이블 아래 레이어에 둔다)
+*/
+.characters {
+  display: flex;
+  bottom: 10%;
+  width: 74%;
+  height: 60%;
+  z-index: 2;
+  overflow: visible;
+  pointer-events: none;
+}
+
+/* 자리 전체가 아니라 내부 hitbox 만 클릭 가능 */
+.characters > * {
+  pointer-events: none;
+}
+
+.table {
+  bottom: 5.5%;
+  width: 60%;
+  height: auto;
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* 테이블 하단 — 주요 연도 넘김 */
+.yearControls {
+  bottom: 5.5%;
+  width: min(92%, 34rem);
+  z-index: 5;
+}
+
+/* 말풍선만 테이블/캐릭터 위에 */
+.detailAnchor {
+  position: absolute;
+  z-index: 7;
+  transform: translate(-50%, calc(-30%));
+  pointer-events: none;
+}
+
+.detailAnchor > * {
+  pointer-events: auto;
+}

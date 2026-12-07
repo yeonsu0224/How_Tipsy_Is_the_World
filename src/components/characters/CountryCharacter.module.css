@@ -1,0 +1,106 @@
+.seat {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  /* 자리는 통과, 클릭은 .hitbox 만 */
+  pointer-events: none;
+}
+
+.party {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.compact {
+  flex: none;
+}
+
+.canvas {
+  position: absolute !important;
+  bottom: 0;
+  left: 50%;
+  height: 100%;
+  transform: translateX(-50%);
+  transform-origin: center bottom;
+  pointer-events: none;
+}
+
+/* 기본 시선과 짠 방향이 다를 때 좌우반전 */
+.flipX .canvas {
+  transform: translateX(-50%) scaleX(-1);
+}
+
+/* 태국 아트보드가 자리 중심보다 조금 왼쪽이라 몸통만 살짝 민다. */
+.seat[data-country="THA"] .canvas {
+  transform: translateX(calc(-50% + 10px));
+}
+
+.seat[data-country="THA"].flipX .canvas {
+  transform: translateX(calc(-50% + 10px)) scaleX(-1);
+}
+
+.seat[data-country="THA"] .hitbox {
+  transform: translateX(calc(-50% + 10px));
+}
+
+/*
+  FitHeight 기준으로 키가 같아지므로,
+  가장 넓은 아트보드(USA ≈ 1.08)도 잘리지 않게 자리를 넓힌다.
+*/
+.party .canvas {
+  width: 310%;
+}
+
+.compact .canvas {
+  width: 100%;
+}
+
+/*
+  실제 캐릭터 몸통에 맞춘 히트박스.
+  넓은 canvas(310%)와 자리 전체 flex 폭을 클릭에서 제외한다.
+*/
+.hitbox {
+  position: absolute;
+  left: 50%;
+  bottom: 6%;
+  z-index: 2;
+  width: 42%;
+  height: 72%;
+  padding: 0;
+  border: 0;
+  border-radius: 45% 45% 28% 28% / 35% 35% 18% 18%;
+  background: transparent;
+  transform: translateX(-50%);
+  cursor: pointer;
+  pointer-events: auto;
+  appearance: none;
+}
+
+.hitbox:focus-visible {
+  outline: 2px solid rgba(244, 230, 212, 0.75);
+  outline-offset: 3px;
+}
+
+/* 국가별 실루엣 폭 보정 */
+.seat[data-country="USA"] .hitbox {
+  width: 48%;
+}
+
+.seat[data-country="RUS"] .hitbox,
+.seat[data-country="DEU"] .hitbox {
+  width: 44%;
+}
+
+.seat[data-country="KOR"] .hitbox,
+.seat[data-country="JAP"] .hitbox,
+.seat[data-country="THA"] .hitbox {
+  width: 38%;
+}
+
+.compact .hitbox {
+  bottom: 2%;
+  width: 62%;
+  height: 82%;
+  border-radius: 40% 40% 24% 24% / 30% 30% 16% 16%;
+}

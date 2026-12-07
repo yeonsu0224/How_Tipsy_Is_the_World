@@ -1,0 +1,7 @@
+# API 키가 에이전트와 인덱스에 올라가지 않도록 막는다.
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
